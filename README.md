@@ -6,7 +6,9 @@
 
 ![版本](https://img.shields.io/badge/中文版-v1.0.0-18685D) ![芯片](https://img.shields.io/badge/ESP32--C3-8_MB-334155) ![词条](https://img.shields.io/badge/词条-9%2C464-B45309) ![释义](https://img.shields.io/badge/中文释义-60%2C453-18685D)
 
-**[下载与刷写](#install) · [三键操作](#keys) · [六本词书](#decks) · [随身工具](#tools) · [版权与侵删](#rights)**
+**[前往 FoloToy 官方应用商店 · 在线体验与一键安装](https://ai-passport.folotoy.cn/plays/3686/)**
+
+**[手动下载与刷写](#install) · [三键操作](#keys) · [六本词书](#decks) · [随身工具](#tools) · [版权与侵删](#rights)**
 
 </div>
 
@@ -26,7 +28,10 @@
 > 封面和下方配图为功能示意，仅供参考。界面、按键布局和显示效果以设备实际运行为准。
 
 <a id="install"></a>
-## 一、下载与刷写
+## 一、安装与在线体验
+ [《一词千面》官方应用商店页面](https://ai-passport.folotoy.cn/plays/3686/)，选择 **在线体验** 即可先试用。想装到 AI Passport 上，选择 **一键安装**，按页面提示操作即可。
+
+### 手动下载与刷写
 
 适用设备为 **FoloToy AI Passport（ESP32-C3、8 MB Flash、240 × 320 竖屏）**。点击下表文件，再选 GitHub 文件页的 **Download raw file**。两种镜像只选一个。
 
